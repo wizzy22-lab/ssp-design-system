@@ -1,0 +1,259 @@
+/* ============================================================
+   SSP Design System — Tokens v1.0.0
+   Direction: Ink Only (무액센트)
+   Platform: Mobile (iOS / Android) · Light only, dark-ready
+   ------------------------------------------------------------
+   CORE RULE
+   화면의 유일한 유채색은 status 5개다. 여섯 번째 유채색을
+   만들지 않는다. 브랜드 개성은 색이 아니라 라운드·타이포·
+   마스코트·카피가 담당한다.
+   ============================================================ */
+
+:root {
+
+  /* ---------- PRIMITIVE · COLOR ---------- */
+  --ssp-ink-50:  #F4F6F8;
+  --ssp-ink-100: #E6EAEF;
+  --ssp-ink-200: #C9D1DA;
+  --ssp-ink-300: #A3AEBD;
+  --ssp-ink-400: #6F7D8F;
+  --ssp-ink-500: #4A5768;
+  --ssp-ink-600: #33404F;
+  --ssp-ink-700: #222D3A;
+  --ssp-ink-800: #151E28;
+  --ssp-ink-900: #0B1118;
+
+  --ssp-n-0:   #FFFFFF;
+  --ssp-n-50:  #F8F9FA;
+  --ssp-n-100: #EFF1F4;
+  --ssp-n-200: #E0E4E9;
+  --ssp-n-300: #C6CCD4;
+  --ssp-n-400: #98A1AC;
+  --ssp-n-500: #6E7884;
+  --ssp-n-600: #4F5862;
+  --ssp-n-700: #373E47;
+  --ssp-n-800: #232930;
+  --ssp-n-900: #12161A;
+
+  --ssp-green-tint:  #E4F5EC;  --ssp-green-solid:  #0B8A57;  --ssp-green-text:  #085C2E;
+  --ssp-amber-tint:  #FBF0D6;  --ssp-amber-solid:  #C2700A;  --ssp-amber-text:  #6B4606;
+  --ssp-blue-tint:   #E7EFFB;  --ssp-blue-solid:   #1B62D6;  --ssp-blue-text:   #12448C;
+  --ssp-red-tint:    #FBEAE8;  --ssp-red-solid:    #C7302A;  --ssp-red-text:    #8A1C14;
+  --ssp-slate-tint:  #EFF1F4;  --ssp-slate-solid:  #6E7884;  --ssp-slate-text:  #454D56;
+
+  /* 마스코트·일러스트 전용. UI 사용 금지 (버튼/칩/배지/아이콘/링크/포커스링) */
+  --ssp-illust-beak:      #FF8C42;
+  --ssp-illust-beak-deep: #E56E20;
+
+  /* ---------- PRIMITIVE · TYPE ---------- */
+  --ssp-font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+                   system-ui, 'Segoe UI', Roboto, sans-serif;
+  --ssp-font-mono: 'SF Mono', 'Roboto Mono', ui-monospace, monospace;
+
+  --ssp-fw-regular: 400;  --ssp-fw-medium: 500;  --ssp-fw-semibold: 650;
+  --ssp-fw-bold: 700;     --ssp-fw-heavy: 750;   --ssp-fw-black: 800;
+
+  --ssp-track-tight: -0.02em;  --ssp-track-snug: -0.015em;  --ssp-track-normal: -0.01em;
+  --ssp-track-none: 0;         --ssp-track-wide: 0.02em;    --ssp-track-wider: 0.05em;
+
+  /* ---------- PRIMITIVE · SPACE (base 4) ---------- */
+  --ssp-space-0: 0px;    --ssp-space-1: 2px;   --ssp-space-2: 4px;   --ssp-space-3: 6px;
+  --ssp-space-4: 8px;    --ssp-space-5: 10px;  --ssp-space-6: 12px;  --ssp-space-7: 16px;
+  --ssp-space-8: 20px;   --ssp-space-9: 24px;  --ssp-space-10: 32px; --ssp-space-11: 40px;
+  --ssp-space-12: 48px;  --ssp-space-13: 64px;
+
+  /* ---------- PRIMITIVE · RADIUS ---------- */
+  --ssp-radius-none: 0px;  --ssp-radius-xs: 4px;   --ssp-radius-sm: 6px;
+  --ssp-radius-md: 8px;    --ssp-radius-lg: 10px;  --ssp-radius-xl: 12px;
+  --ssp-radius-2xl: 16px;  --ssp-radius-3xl: 20px; --ssp-radius-full: 9999px;
+
+  /* ---------- PRIMITIVE · SHADOW ---------- */
+  --ssp-shadow-1: 0 1px 2px rgba(11,17,24,.08);
+  --ssp-shadow-2: 0 1px 2px rgba(11,17,24,.10), 0 4px 10px -3px rgba(11,17,24,.16);
+  --ssp-shadow-3: 0 1px 2px rgba(11,17,24,.10), 0 8px 20px -6px rgba(11,17,24,.22);
+  --ssp-shadow-4: 0 -2px 6px rgba(11,17,24,.06), 0 -14px 34px -10px rgba(11,17,24,.24);
+  --ssp-shadow-5: 0 2px 6px rgba(11,17,24,.14), 0 20px 44px -12px rgba(11,17,24,.30);
+
+  /* ---------- PRIMITIVE · MOTION ---------- */
+  --ssp-dur-instant: 100ms;  --ssp-dur-fast: 160ms;  --ssp-dur-normal: 220ms;
+  --ssp-dur-slow: 320ms;     --ssp-dur-slower: 480ms;
+  --ssp-ease-standard: cubic-bezier(.2,0,0,1);
+  --ssp-ease-enter:    cubic-bezier(.05,.7,.1,1);
+  --ssp-ease-exit:     cubic-bezier(.3,0,.8,.15);
+  --ssp-ease-spring:   cubic-bezier(.34,1.4,.64,1);
+
+
+  /* ============================================================
+     SEMANTIC
+     ============================================================ */
+
+  /* ---------- SURFACE ---------- */
+  --ssp-surface-page:         var(--ssp-n-0);
+  --ssp-surface-sunken:       var(--ssp-n-50);
+  --ssp-surface-card:         var(--ssp-n-0);
+  --ssp-surface-overlay:      var(--ssp-n-0);      /* 지도 위. alpha 1.0 고정, blur 금지 */
+  --ssp-surface-suggestion:   var(--ssp-n-50);     /* 예측·제안 컨테이너 전용 */
+  --ssp-surface-inverse:      var(--ssp-ink-800);
+  --ssp-surface-inverse-deep: var(--ssp-ink-900);
+  --ssp-surface-scrim:        rgba(11,17,24,.48);
+
+  /* ---------- CONTENT (숫자는 페이지 배경 대비) ---------- */
+  --ssp-content-primary:        var(--ssp-n-900);   /* 18.18 */
+  --ssp-content-secondary:      var(--ssp-n-500);   /*  4.48 */
+  --ssp-content-tertiary:       var(--ssp-n-400);   /*  2.62 · 플레이스홀더 전용, 정보 전달 금지 */
+  --ssp-content-disabled:       var(--ssp-n-300);
+  --ssp-content-on-inverse:     var(--ssp-n-0);     /* 16.82 on ink-800 */
+  --ssp-content-on-inverse-muted: var(--ssp-ink-300); /* 6.41 on ink-800 */
+  --ssp-content-link:           var(--ssp-ink-700); /* 13.96 · underline 필수 */
+
+  /* ---------- BORDER ---------- */
+  --ssp-border-subtle:      var(--ssp-n-100);
+  --ssp-border-default:     var(--ssp-n-200);
+  --ssp-border-strong:      var(--ssp-n-300);
+  --ssp-border-suggestion:  var(--ssp-n-300);       /* dashed 1.5px */
+  --ssp-border-focus-light: var(--ssp-ink-600);     /* 10.57 · 밝은 배경 */
+  --ssp-border-focus-dark:  var(--ssp-n-0);         /* 16.82 · 잉크 배경 */
+  --ssp-border-focus-width: 2px;
+  --ssp-border-focus-offset:2px;
+  --ssp-border-map-pin:     var(--ssp-n-0);
+  --ssp-border-map-pin-width: 2px;
+
+  /* ---------- ACTION (위계는 명도와 채움 방식으로만) ---------- */
+  --ssp-action-primary-bg:            var(--ssp-ink-800);  /* 16.82 with white */
+  --ssp-action-primary-text:          var(--ssp-n-0);
+  --ssp-action-primary-bg-hover:      var(--ssp-ink-700);
+  --ssp-action-primary-bg-press:      var(--ssp-ink-900);
+  --ssp-action-primary-bg-disabled:   var(--ssp-n-200);
+  --ssp-action-primary-text-disabled: var(--ssp-n-400);
+
+  --ssp-action-secondary-bg:       var(--ssp-n-0);
+  --ssp-action-secondary-text:     var(--ssp-ink-700);
+  --ssp-action-secondary-border:   var(--ssp-n-200);
+  --ssp-action-secondary-bg-press: var(--ssp-n-50);
+
+  --ssp-action-tertiary-bg:       transparent;
+  --ssp-action-tertiary-text:     var(--ssp-ink-600);
+  --ssp-action-tertiary-bg-press: var(--ssp-n-100);
+
+  --ssp-action-destructive-bg:   var(--ssp-red-solid);
+  --ssp-action-destructive-text: var(--ssp-n-0);
+  --ssp-action-destructive-text-only: var(--ssp-red-text);
+
+  --ssp-action-selected-bg:     var(--ssp-ink-800);
+  --ssp-action-selected-text:   var(--ssp-n-0);
+  --ssp-action-rest-bg:         var(--ssp-n-0);
+  --ssp-action-rest-text:       var(--ssp-ink-700);
+  --ssp-action-rest-border:     var(--ssp-n-200);
+
+  /* ---------- STATUS · 화면의 유일한 유채색 ----------
+     색 단독 사용 금지. 아이콘 또는 텍스트 라벨 항상 동반. */
+  --ssp-status-recruiting-tint:  var(--ssp-green-tint);
+  --ssp-status-recruiting-solid: var(--ssp-green-solid);
+  --ssp-status-recruiting-text:  var(--ssp-green-text);   /* 7.20 on tint */
+
+  --ssp-status-closing-tint:  var(--ssp-amber-tint);
+  --ssp-status-closing-solid: var(--ssp-amber-solid);
+  --ssp-status-closing-text:  var(--ssp-amber-text);      /* 7.40 on tint */
+
+  --ssp-status-full-tint:  var(--ssp-slate-tint);
+  --ssp-status-full-solid: var(--ssp-slate-solid);
+  --ssp-status-full-text:  var(--ssp-slate-text);         /* 7.58 on tint */
+
+  --ssp-status-confirmed-tint:  var(--ssp-blue-tint);
+  --ssp-status-confirmed-solid: var(--ssp-blue-solid);
+  --ssp-status-confirmed-text:  var(--ssp-blue-text);     /* 8.13 on tint */
+
+  --ssp-status-cancelled-tint:  var(--ssp-red-tint);
+  --ssp-status-cancelled-solid: var(--ssp-red-solid);
+  --ssp-status-cancelled-text:  var(--ssp-red-text);      /* 7.99 on tint */
+
+  /* ---------- PREDICTION ----------
+     확정 데이터와 같은 시각적 무게 금지. 파선 + 상시 편집 어포던스. */
+  --ssp-pred-surface:      var(--ssp-n-50);
+  --ssp-pred-border:       var(--ssp-n-300);
+  --ssp-pred-border-style: dashed;
+  --ssp-pred-border-width: 1.5px;
+  --ssp-pred-label:        var(--ssp-ink-500);
+  --ssp-pred-value:        var(--ssp-n-900);
+  --ssp-pred-meta:         var(--ssp-n-500);
+  --ssp-pred-conf-high:    var(--ssp-ink-600);   /* 8경기+ · 단일 숫자 */
+  --ssp-pred-conf-medium:  var(--ssp-ink-500);   /* 4경기+ · 범위 표기 */
+  --ssp-pred-conf-low:     var(--ssp-n-500);     /* 미만  · 범위 + 직접입력 유도 */
+
+  /* ---------- MAP ----------
+     오버레이는 불투명. blur·반투명·1px 보더 분리 금지 — 그림자로만 분리. */
+  --ssp-map-overlay-surface: var(--ssp-n-0);
+  --ssp-map-chip-shadow:  var(--ssp-shadow-2);
+  --ssp-map-card-shadow:  var(--ssp-shadow-3);
+  --ssp-map-sheet-shadow: var(--ssp-shadow-4);
+  --ssp-map-pin-size: 28px;
+  --ssp-map-pin-size-active: 36px;
+  --ssp-map-my-location: var(--ssp-ink-800);
+
+  /* ---------- COMPONENT RADIUS ----------
+     무액센트의 경직성을 상쇄하는 첫 번째 레버. 한 단계씩 크게. */
+  --ssp-r-button: 12px;   --ssp-r-input: 12px;   --ssp-r-chip: 9999px;
+  --ssp-r-card: 16px;     --ssp-r-sheet: 20px;   --ssp-r-badge: 6px;
+  --ssp-r-thumbnail: 10px;--ssp-r-modal: 20px;   --ssp-r-toast: 12px;
+
+  /* ---------- DENSITY · default = comfortable (플레이어) ---------- */
+  --ssp-control-height: 48px;
+  --ssp-touch-target:   48px;
+  --ssp-card-pad-x:     16px;
+  --ssp-card-pad-y:     16px;
+  --ssp-card-gap:       12px;
+  --ssp-list-row-h:     72px;
+  --ssp-section-gap:    28px;
+  --ssp-screen-pad-x:   16px;
+}
+
+/* compact = 팀 리드 콘솔. 정보 밀도가 곧 친절함인 화면. */
+[data-density="compact"] {
+  --ssp-control-height: 44px;
+  --ssp-touch-target:   44px;
+  --ssp-card-pad-x:     14px;
+  --ssp-card-pad-y:     12px;
+  --ssp-card-gap:       8px;
+  --ssp-list-row-h:     56px;
+  --ssp-section-gap:    20px;
+  --ssp-screen-pad-x:   16px;
+}
+
+
+/* ============================================================
+   TYPOGRAPHY CLASSES
+   ============================================================ */
+.ssp-display1 { font-size:34px; line-height:40px; font-weight:800; letter-spacing:-.02em; }
+.ssp-title1   { font-size:24px; line-height:32px; font-weight:750; letter-spacing:-.02em; }
+.ssp-title2   { font-size:20px; line-height:28px; font-weight:700; letter-spacing:-.015em; }
+.ssp-title3   { font-size:17px; line-height:24px; font-weight:700; letter-spacing:-.01em; }
+.ssp-body1    { font-size:16px; line-height:24px; font-weight:400; letter-spacing:-.01em; }
+.ssp-body2    { font-size:15px; line-height:22px; font-weight:400; letter-spacing:-.01em; }
+.ssp-body3    { font-size:13px; line-height:19px; font-weight:400; letter-spacing:0; }
+.ssp-label1   { font-size:15px; line-height:20px; font-weight:650; letter-spacing:-.01em; }
+.ssp-label2   { font-size:13px; line-height:18px; font-weight:700; letter-spacing:-.01em; }
+.ssp-label3   { font-size:11px; line-height:14px; font-weight:750; letter-spacing:.02em; }
+.ssp-caption  { font-size:12px; line-height:16px; font-weight:500; letter-spacing:0; }
+.ssp-number1  { font-size:28px; line-height:32px; font-weight:800; letter-spacing:-.02em;
+                font-variant-numeric:tabular-nums; font-feature-settings:'tnum'; }
+.ssp-number2  { font-size:20px; line-height:24px; font-weight:750; letter-spacing:-.015em;
+                font-variant-numeric:tabular-nums; font-feature-settings:'tnum'; }
+
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+:where(button, a, [role="button"], input, select, textarea):focus-visible {
+  outline: var(--ssp-border-focus-width) solid var(--ssp-border-focus-light);
+  outline-offset: var(--ssp-border-focus-offset);
+}
+[data-surface="inverse"] :where(button, a, [role="button"]):focus-visible {
+  outline-color: var(--ssp-border-focus-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ssp-dur-instant: 0ms; --ssp-dur-fast: 0ms; --ssp-dur-normal: 0ms;
+    --ssp-dur-slow: 0ms;    --ssp-dur-slower: 0ms;
+  }
+}

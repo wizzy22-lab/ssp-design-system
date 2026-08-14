@@ -1,0 +1,209 @@
+/* ============================================================
+   SSP Design System — html.to.design 임포트용 스타일
+   문서 장식 없음. 컴포넌트만 실제 규격으로.
+   ============================================================ */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-serif;
+  background:var(--ssp-n-100);color:var(--ssp-n-900);-webkit-font-smoothing:antialiased;
+  font-variant-numeric:tabular-nums;padding:48px}
+.page{max-width:1200px;margin:0 auto}
+.page-title{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+.page-sub{font-size:14px;color:var(--ssp-n-500);margin-bottom:40px}
+
+.group{background:var(--ssp-n-0);border:1px solid var(--ssp-n-200);border-radius:16px;
+  padding:32px;margin-bottom:24px}
+.group-name{font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ssp-n-500);margin-bottom:24px}
+.specs{display:flex;gap:32px;flex-wrap:wrap;align-items:flex-start}
+.spec{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.spec-label{font-size:11px;font-weight:700;color:var(--ssp-n-400);letter-spacing:.03em}
+
+/* ---------- Button ---------- */
+.btn{height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;
+  justify-content:center;font-size:15px;line-height:20px;font-weight:650;letter-spacing:-.01em;
+  white-space:nowrap;min-width:358px}
+.btn.inline{height:36px;min-width:0;padding:0 14px;font-size:13px;font-weight:700}
+.btn.compact{height:44px}
+.btn-primary{background:var(--ssp-ink-800);color:var(--ssp-n-0)}
+.btn-primary-press{background:var(--ssp-ink-900);color:var(--ssp-n-0)}
+.btn-secondary{background:var(--ssp-n-0);color:var(--ssp-ink-700);border:1px solid var(--ssp-n-200)}
+.btn-tertiary{background:transparent;color:var(--ssp-ink-600)}
+.btn-destructive{background:var(--ssp-red-solid);color:var(--ssp-n-0)}
+.btn-disabled{background:var(--ssp-n-200);color:var(--ssp-n-400)}
+
+/* ---------- StatusBadge ---------- */
+.badge{height:24px;padding:0 10px;border-radius:6px;display:inline-flex;align-items:center;
+  gap:6px;font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;white-space:nowrap}
+.badge-dot{width:6px;height:6px;border-radius:9999px}
+.badge-recruiting{background:var(--ssp-green-tint);color:var(--ssp-green-text)}
+.badge-recruiting .badge-dot{background:var(--ssp-green-solid)}
+.badge-closing{background:var(--ssp-amber-tint);color:var(--ssp-amber-text)}
+.badge-closing .badge-dot{background:var(--ssp-amber-solid)}
+.badge-full{background:var(--ssp-slate-tint);color:var(--ssp-slate-text)}
+.badge-full .badge-dot{background:var(--ssp-slate-solid)}
+.badge-confirmed{background:var(--ssp-blue-tint);color:var(--ssp-blue-text)}
+.badge-confirmed .badge-dot{background:var(--ssp-blue-solid)}
+.badge-cancelled{background:var(--ssp-red-tint);color:var(--ssp-red-text)}
+.badge-cancelled .badge-dot{background:var(--ssp-red-solid)}
+
+/* ---------- FilterChip ---------- */
+.chip{height:36px;padding:0 14px;border-radius:9999px;display:inline-flex;align-items:center;
+  font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em}
+.chip-rest{background:var(--ssp-n-0);color:var(--ssp-ink-700);border:1px solid var(--ssp-n-200)}
+.chip-selected{background:var(--ssp-ink-800);color:var(--ssp-n-0)}
+
+/* ---------- Input ---------- */
+.input{width:358px;height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--ssp-n-200);
+  background:var(--ssp-n-0);display:flex;align-items:center;font-size:15px;line-height:22px}
+.input-placeholder{color:var(--ssp-n-400)}
+.input-filled{color:var(--ssp-n-900)}
+.input-focus{border-color:var(--ssp-ink-600);outline:2px solid var(--ssp-ink-600);outline-offset:2px}
+.input-error{border-color:var(--ssp-red-solid);color:var(--ssp-n-900)}
+.input-textarea{height:120px;align-items:flex-start;padding-top:14px}
+
+/* ---------- Avatar / Thumbnail ---------- */
+.avatar{border-radius:9999px;background:var(--ssp-ink-100);color:var(--ssp-ink-500);
+  display:flex;align-items:center;justify-content:center;font-weight:750;flex:0 0 auto}
+.avatar-sm{width:32px;height:32px;font-size:11px}
+.avatar-md{width:40px;height:40px;font-size:13px}
+.avatar-lg{width:56px;height:56px;font-size:17px}
+.thumb{width:44px;height:44px;border-radius:10px;background:var(--ssp-ink-100);
+  display:flex;align-items:center;justify-content:center;font-size:18px;flex:0 0 auto}
+
+/* ---------- GameCard ---------- */
+.gamecard{width:358px;border-radius:16px;border:1px solid var(--ssp-n-200);
+  background:var(--ssp-n-0);padding:16px;display:flex;gap:12px;align-items:flex-start}
+.gamecard-closed{background:var(--ssp-n-50)}
+.gc-body{display:flex;flex-direction:column;gap:3px;flex:1}
+.gc-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em;color:var(--ssp-n-900)}
+.gamecard-closed .gc-title{color:var(--ssp-n-500)}
+.gc-meta{font-size:13px;line-height:19px;color:var(--ssp-n-500)}
+.gc-badge-row{margin-top:6px}
+
+/* ---------- ListRow ---------- */
+.listrow{width:358px;height:72px;padding:0 16px;display:flex;align-items:center;gap:12px;
+  background:var(--ssp-n-0);border-bottom:1px solid var(--ssp-n-100)}
+.listrow-compact{height:56px}
+.lr-body{display:flex;flex-direction:column;gap:2px;flex:1}
+.lr-title{font-size:15px;line-height:20px;font-weight:650;letter-spacing:-.01em;color:var(--ssp-n-900)}
+.lr-sub{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-500)}
+.lr-chevron{width:24px;height:24px;display:flex;align-items:center;justify-content:center;
+  color:var(--ssp-n-300);font-size:18px}
+
+/* ---------- AppHeader ---------- */
+.appheader{width:390px;height:56px;padding:0 16px;display:flex;align-items:center;gap:12px;
+  background:var(--ssp-n-0);border-bottom:1px solid var(--ssp-n-100)}
+.ah-icon{width:24px;height:24px;display:flex;align-items:center;justify-content:center;
+  font-size:18px;color:var(--ssp-n-900)}
+.ah-title{flex:1;text-align:center;font-size:17px;line-height:24px;font-weight:700;
+  letter-spacing:-.01em}
+
+/* ---------- BottomNav ---------- */
+.bottomnav{width:390px;height:64px;display:flex;background:var(--ssp-n-0);
+  border-top:1px solid var(--ssp-n-200)}
+.bn-tab{width:78px;height:64px;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:3px}
+.bn-icon{font-size:20px;line-height:24px;color:var(--ssp-n-400);opacity:.55}
+.bn-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-400)}
+.bn-tab-active .bn-icon{color:var(--ssp-ink-800);opacity:1}
+.bn-tab-active .bn-label{color:var(--ssp-ink-800)}
+
+/* ---------- BottomSheet ---------- */
+.sheet{width:390px;background:var(--ssp-n-0);border-radius:20px 20px 0 0;
+  box-shadow:var(--ssp-shadow-4);padding:12px 16px 20px}
+.sheet-handle{width:36px;height:4px;border-radius:9999px;background:var(--ssp-n-200);
+  margin:0 auto 14px}
+
+/* ---------- SearchBar ---------- */
+.searchbar{width:358px;height:48px;padding:0 14px;border-radius:12px;background:var(--ssp-n-0);
+  box-shadow:var(--ssp-shadow-2);display:flex;align-items:center;gap:10px;
+  font-size:15px;line-height:22px}
+
+/* ---------- FAB ---------- */
+.fab{width:48px;height:48px;border-radius:9999px;background:var(--ssp-ink-800);
+  color:var(--ssp-n-0);display:flex;align-items:center;justify-content:center;
+  font-size:20px;box-shadow:var(--ssp-shadow-2)}
+
+/* ---------- MapPin — 회전 없음 ----------
+   border-radius 순서는 top-left / top-right / bottom-right / bottom-left.
+   bottom-left만 4로 두면 회전 없이 좌하단이 뾰족한 물방울이 된다.
+   회전을 쓰면 임포트 시 레이어가 어긋나므로 쓰지 않는다. */
+.pin{width:36px;height:36px;border-radius:9999px 9999px 9999px 4px;
+  border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;line-height:16px;font-weight:800;color:var(--ssp-n-0)}
+.pin-selected{width:44px;height:44px;font-size:15px}
+.pin-recruiting{background:var(--ssp-green-solid)}
+.pin-closing{background:var(--ssp-amber-solid)}
+.pin-full{background:var(--ssp-slate-solid)}
+.pin-confirmed{background:var(--ssp-blue-solid)}
+.pin-cancelled{background:var(--ssp-red-solid)}
+.cluster{width:44px;height:44px;border-radius:9999px;background:var(--ssp-ink-800);
+  border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;line-height:18px;font-weight:800;color:var(--ssp-n-0)}
+
+/* ---------- PredictionCard ---------- */
+.prediction{width:358px;border-radius:16px;padding:18px;background:var(--ssp-n-50);
+  border:2px dashed var(--ssp-n-300);display:flex;flex-direction:column;gap:8px;position:relative}
+.pc-conf{display:flex;align-items:center;gap:6px;font-size:11px;line-height:14px;
+  font-weight:750;letter-spacing:.02em}
+.pc-dots{display:flex;gap:3px}
+.pc-dot{width:6px;height:6px;border-radius:9999px;background:var(--ssp-n-300)}
+.pc-value{font-size:28px;line-height:32px;font-weight:800;letter-spacing:-.02em;color:var(--ssp-n-900)}
+.pc-meta{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-500)}
+.pc-stepper{display:flex;gap:8px;margin-top:6px}
+.pc-step{width:36px;height:36px;border-radius:8px;border:1px solid var(--ssp-n-200);
+  background:var(--ssp-n-0);display:flex;align-items:center;justify-content:center;
+  font-size:17px;font-weight:700;color:var(--ssp-n-700)}
+.pc-edit{position:absolute;top:18px;right:18px;height:32px;padding:0 12px;border-radius:8px;
+  border:1px solid var(--ssp-n-200);background:var(--ssp-n-0);display:flex;align-items:center;
+  font-size:11px;line-height:14px;font-weight:750;color:var(--ssp-ink-700)}
+.pc-high .pc-conf{color:var(--ssp-ink-600)}
+.pc-high .pc-dot{background:var(--ssp-ink-600)}
+.pc-medium .pc-conf{color:var(--ssp-ink-500)}
+.pc-medium .pc-dot-on{background:var(--ssp-ink-500)}
+.pc-low .pc-conf{color:var(--ssp-n-500)}
+.pc-low .pc-dot-on{background:var(--ssp-n-500)}
+
+/* ---------- CopyableBlock ---------- */
+.copyable{width:358px;border-radius:12px;border:1px solid var(--ssp-n-200);
+  background:var(--ssp-n-0);overflow:hidden}
+.cb-header{height:44px;padding:0 16px;background:var(--ssp-n-50);
+  border-bottom:1px solid var(--ssp-n-100);display:flex;align-items:center;
+  justify-content:space-between}
+.cb-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-500)}
+.cb-body{padding:16px;font-family:'SF Mono','Roboto Mono',ui-monospace,monospace;
+  font-size:13px;line-height:24px;color:var(--ssp-n-800);white-space:pre-line}
+
+/* ---------- EmptyState ---------- */
+.empty{width:358px;border-radius:16px;border:1px solid var(--ssp-n-200);background:var(--ssp-n-0);
+  padding:32px 20px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.empty-icon{width:72px;height:72px;border-radius:9999px;background:var(--ssp-n-100);
+  display:flex;align-items:center;justify-content:center;font-size:32px;margin-bottom:10px}
+.empty-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em}
+.empty-desc{font-size:13px;line-height:19px;color:var(--ssp-n-500);text-align:center;
+  margin-bottom:12px}
+
+/* ---------- Skeleton ---------- */
+.skeleton-card{width:358px;border-radius:16px;border:1px solid var(--ssp-n-200);
+  background:var(--ssp-n-0);padding:16px;display:flex;gap:12px}
+.skel{background:var(--ssp-n-100);border-radius:6px}
+.skel-thumb{width:44px;height:44px;border-radius:10px;flex:0 0 auto}
+.skel-body{display:flex;flex-direction:column;gap:8px;flex:1}
+
+/* ---------- 스와치 (Foundations) ---------- */
+.swatch-row{display:flex;flex-wrap:wrap;gap:12px}
+.swatch{width:120px}
+.swatch-chip{width:120px;height:72px;border-radius:8px;border:1px solid var(--ssp-n-200)}
+.swatch-name{font-size:12px;line-height:16px;font-weight:700;margin-top:8px;color:var(--ssp-n-900)}
+.swatch-hex{font-size:11px;line-height:14px;font-weight:500;color:var(--ssp-n-500)}
+.type-row{display:flex;flex-direction:column;gap:6px;padding:14px 0;
+  border-bottom:1px solid var(--ssp-n-100)}
+.type-name{font-size:11px;line-height:14px;font-weight:750;color:var(--ssp-n-400);letter-spacing:.03em}
+.shadow-row{display:flex;gap:20px;flex-wrap:wrap}
+.shadow-box{width:140px;height:88px;border-radius:12px;background:var(--ssp-n-0);
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
+  color:var(--ssp-n-500)}

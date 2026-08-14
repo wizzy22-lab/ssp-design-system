@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<link rel="stylesheet" href="ssp-tokens.css">
+<link rel="stylesheet" href="site.css">
+<title>05 New Components</title>
+</head>
+<body>
+<div class="page">
+<div class="page-title">05 New Components</div>
+<div class="page-sub">PredictionCard · CopyableBlock · EmptyState · Skeleton</div>
+<div class="group">
+<div class="group-name">PredictionCard — 358 · radius 16 · 2px dashed · status 색 금지</div>
+<div class="specs">
+<div class="spec"><div class="prediction pc-high"><div class="pc-edit">수정</div><div class="pc-conf"><div class="pc-dots"><div class="pc-dot pc-dot-on"></div><div class="pc-dot pc-dot-on"></div><div class="pc-dot pc-dot-on"></div></div>확신 높음</div><div class="pc-value">게스트 4명</div><div class="pc-meta">누적 12경기 · 편차 ±0.6</div><div class="pc-stepper"><div class="pc-step">−</div><div class="pc-step">+</div></div></div><div class="spec-label">high · 누적 8경기 이상</div></div>
+<div class="spec"><div class="prediction pc-medium"><div class="pc-edit">수정</div><div class="pc-conf"><div class="pc-dots"><div class="pc-dot pc-dot-on"></div><div class="pc-dot pc-dot-on"></div><div class="pc-dot"></div></div>확신 보통</div><div class="pc-value">게스트 3~5명</div><div class="pc-meta">누적 6경기 · 편차 ±1.4</div><div class="pc-stepper"><div class="pc-step">−</div><div class="pc-step">+</div></div></div><div class="spec-label">medium · 누적 4경기 이상</div></div>
+<div class="spec"><div class="prediction pc-low"><div class="pc-edit">직접 입력</div><div class="pc-conf"><div class="pc-dots"><div class="pc-dot pc-dot-on"></div><div class="pc-dot"></div><div class="pc-dot"></div></div>데이터 부족</div><div class="pc-value">게스트 2~6명</div><div class="pc-meta">누적 2경기 · 직접 정해주세요</div><div class="pc-stepper"><div class="pc-step">−</div><div class="pc-step">+</div></div></div><div class="spec-label">low · 4경기 미만</div></div>
+
+</div>
+</div>
+<div class="group">
+<div class="group-name">CopyableBlock — 358 · mono 13/24 · 이모지 금지</div>
+<div class="specs">
+<div class="spec"><div class="copyable"><div class="cb-header"><div class="cb-label">생성된 모집글</div>
+<div class="btn inline btn-secondary">복사</div></div>
+<div class="cb-body">[게스트 모집] 슛슛펭귄
+8월 14일 (수) 19:00-21:00
+역삼 실내체육관
+중급 · 5v5 · 12,000원
+게스트 3~5명 모집합니다
+
+신청: 앱에서 바로 신청 가능</div></div><div class="spec-label">default</div></div>
+
+</div>
+</div>
+<div class="group">
+<div class="group-name">EmptyState · Skeleton — 마스코트는 여기서만</div>
+<div class="specs">
+<div class="spec"><div class="empty"><div class="empty-icon">🐧</div>
+<div class="empty-title">이 근처는 조용하네요</div>
+<div class="empty-desc">반경 5km 안에 모집 중인 경기가 없어요.<br>범위를 넓히거나 다른 날짜를 볼까요?</div>
+<div class="btn btn-primary" style="min-width:318px">반경 10km로 넓히기</div></div><div class="spec-label">empty</div></div>
+<div class="spec"><div class="skeleton-card"><div class="skel skel-thumb"></div><div class="skel-body">
+<div class="skel" style="width:70%;height:15px"></div>
+<div class="skel" style="width:45%;height:12px"></div>
+<div class="skel" style="width:32%;height:20px"></div></div></div><div class="spec-label">skeleton — 애니메이션 없음</div></div>
+
+</div>
+</div>
+</div>
+</body>
+</html>
