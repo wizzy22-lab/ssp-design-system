@@ -132,12 +132,12 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
    SVG path로 그리므로 Figma 임포트 시 벡터 레이어가 된다.
    분리는 흰 외곽선 2px가 담당한다 — drop-shadow는 시스템 금지 항목이다. */
 .pin{position:relative;width:36px;height:44px;flex:0 0 auto}
-.pin svg{position:absolute;top:0;left:0;width:36px;height:44px}
+.pin>svg{position:absolute;top:0;left:0;width:36px;height:44px}
 .pin span{position:absolute;top:0;left:0;width:36px;height:34px;
   display:flex;align-items:center;justify-content:center;
   font-size:13px;line-height:16px;font-weight:800;color:var(--ssp-n-0)}
 .pin-selected{width:44px;height:54px}
-.pin-selected svg{width:44px;height:54px}
+.pin-selected>svg{width:44px;height:54px}
 .pin-selected span{width:44px;height:42px;font-size:15px;line-height:18px}
 .cluster{width:44px;height:44px;border-radius:9999px;background:var(--ssp-ink-800);
   border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
@@ -214,7 +214,8 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   color:var(--ssp-n-900)}
 .ms-name{font-family:'SF Mono',ui-monospace,monospace;font-size:10px;color:var(--ssp-n-400)}
 .mascot{display:block}
-.pin-glyph{display:block}
+.pin-glyph{display:block;width:14px;height:14px}
+.pin-selected .pin-glyph{width:16px;height:16px}
 .thumb-muted{background:var(--ssp-n-100)}
 .thumb{color:var(--ssp-ink-500)}
 
