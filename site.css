@@ -126,24 +126,23 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   color:var(--ssp-n-0);display:flex;align-items:center;justify-content:center;
   font-size:20px;box-shadow:var(--ssp-shadow-2)}
 
-/* ---------- MapPin — 회전 없음 ----------
-   border-radius 순서는 top-left / top-right / bottom-right / bottom-left.
-   bottom-left만 4로 두면 회전 없이 좌하단이 뾰족한 물방울이 된다.
-   회전을 쓰면 임포트 시 레이어가 어긋나므로 쓰지 않는다. */
-.pin{width:36px;height:36px;border-radius:9999px 9999px 9999px 4px;
-  border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
+/* ---------- MapPin — SVG 물방울 ----------
+   네이버 POI는 전부 원형 22~28px이다. 우리 핀은 아래로 뾰족한 물방울이라
+   실루엣이 완전히 다르고, 끝점이 실제 좌표를 가리킨다.
+   SVG path로 그리므로 Figma 임포트 시 벡터 레이어가 된다.
+   분리는 흰 외곽선 2px가 담당한다 — drop-shadow는 시스템 금지 항목이다. */
+.pin{position:relative;width:36px;height:44px;flex:0 0 auto}
+.pin svg{position:absolute;top:0;left:0;width:36px;height:44px}
+.pin span{position:absolute;top:0;left:0;width:36px;height:34px;
   display:flex;align-items:center;justify-content:center;
   font-size:13px;line-height:16px;font-weight:800;color:var(--ssp-n-0)}
-.pin-selected{width:44px;height:44px;font-size:15px}
-.pin-recruiting{background:var(--ssp-green-solid)}
-.pin-closing{background:var(--ssp-amber-solid)}
-.pin-full{background:var(--ssp-slate-solid)}
-.pin-confirmed{background:var(--ssp-blue-solid)}
-.pin-cancelled{background:var(--ssp-red-solid)}
+.pin-selected{width:44px;height:54px}
+.pin-selected svg{width:44px;height:54px}
+.pin-selected span{width:44px;height:42px;font-size:15px;line-height:18px}
 .cluster{width:44px;height:44px;border-radius:9999px;background:var(--ssp-ink-800);
   border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
   display:flex;align-items:center;justify-content:center;
-  font-size:14px;line-height:18px;font-weight:800;color:var(--ssp-n-0)}
+  font-size:14px;line-height:18px;font-weight:800;color:var(--ssp-n-0);flex:0 0 auto}
 
 /* ---------- PredictionCard ---------- */
 .prediction{width:358px;border-radius:16px;padding:18px;background:var(--ssp-n-50);
