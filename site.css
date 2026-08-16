@@ -23,8 +23,8 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 /* ---------- Button ---------- */
 .btn{height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;
   justify-content:center;font-size:15px;line-height:20px;font-weight:650;letter-spacing:-.01em;
-  white-space:nowrap;min-width:358px}
-.btn.inline{height:36px;min-width:0;padding:0 14px;font-size:13px;font-weight:700}
+  white-space:nowrap;width:358px}
+.btn.inline{height:36px;width:auto;padding:0 14px;font-size:13px;font-weight:700}
 .btn.compact{height:44px}
 .btn-primary{background:var(--ssp-ink-800);color:var(--ssp-n-0)}
 .btn-primary-press{background:var(--ssp-ink-900);color:var(--ssp-n-0)}
@@ -206,3 +206,72 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .shadow-box{width:140px;height:88px;border-radius:12px;background:var(--ssp-n-0);
   display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
   color:var(--ssp-n-500)}
+
+/* ---------- 아이콘 · Material Symbols ---------- */
+.icon{display:block;flex:0 0 auto}
+.icon-box{width:48px;height:48px;border-radius:10px;background:var(--ssp-n-50);
+  border:1px solid var(--ssp-n-200);display:flex;align-items:center;justify-content:center;
+  color:var(--ssp-n-900)}
+.ms-name{font-family:'SF Mono',ui-monospace,monospace;font-size:10px;color:var(--ssp-n-400)}
+.mascot{display:block}
+.pin-glyph{display:block}
+.thumb-muted{background:var(--ssp-n-100)}
+.thumb{color:var(--ssp-ink-500)}
+
+/* ---------- Button 추가 상태 ---------- */
+.btn-secondary-press{background:var(--ssp-n-50);color:var(--ssp-ink-700);border:1px solid var(--ssp-n-200)}
+.btn-tertiary-press{background:var(--ssp-n-100);color:var(--ssp-ink-600)}
+
+/* ---------- AppHeader + tabs ---------- */
+.appheader-tabs{width:390px}
+.segment{width:390px;height:44px;display:flex;background:var(--ssp-n-0);
+  border-bottom:1px solid var(--ssp-n-200)}
+.seg-tab{flex:1;display:flex;align-items:center;justify-content:center;
+  font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em;color:var(--ssp-n-500)}
+.seg-tab-on{color:var(--ssp-ink-800);border-bottom:2px solid var(--ssp-ink-800)}
+
+/* ---------- BottomSheet 내부 ---------- */
+.sheet-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em;
+  color:var(--ssp-n-900);margin-bottom:16px}
+.sheet-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;
+  color:var(--ssp-n-500);margin:16px 0 8px}
+.chiprow{display:flex;gap:8px;flex-wrap:wrap}
+.picker{display:flex;gap:8px;background:var(--ssp-n-50);border-radius:12px;padding:8px}
+.picker-col{flex:1;display:flex;flex-direction:column;gap:4px}
+.picker-item{height:36px;display:flex;align-items:center;justify-content:center;
+  font-size:15px;line-height:22px;color:var(--ssp-n-400);border-radius:8px}
+.picker-item-on{background:var(--ssp-n-0);color:var(--ssp-n-900);font-weight:700}
+
+/* ---------- SearchBar 내부 ---------- */
+.sb-icon{width:20px;height:20px;flex:0 0 auto;color:var(--ssp-n-500)}
+.sb-text{flex:1;font-size:15px;line-height:22px;color:var(--ssp-n-900)}
+.sb-ph{color:var(--ssp-n-400)}
+
+/* ---------- 화면 프레임 ---------- */
+.framewrap{display:flex;flex-direction:column;gap:10px}
+.frame{width:390px;height:844px;background:var(--ssp-n-0);border:1px solid var(--ssp-n-200);
+  border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.sb{height:48px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;
+  background:var(--ssp-n-0);flex:0 0 auto}
+.sb-time{font-size:15px;line-height:20px;font-weight:650;color:var(--ssp-n-900)}
+.sb-right{display:flex;gap:6px;align-items:center}
+.sb-sig,.sb-wifi,.sb-bat{height:12px;border-radius:3px;background:var(--ssp-n-900)}
+.sb-sig{width:18px}.sb-wifi{width:16px}.sb-bat{width:24px}
+.frame-scroll{height:642px;padding:16px;overflow:hidden;background:var(--ssp-n-0);
+  display:flex;flex-direction:column;flex:0 0 auto}
+.frame-slot{flex:1;border:1.5px dashed var(--ssp-n-300);border-radius:12px;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  font-size:13px;line-height:19px;color:var(--ssp-n-400)}
+.hi{height:34px;display:flex;align-items:center;justify-content:center;
+  background:var(--ssp-n-0);flex:0 0 auto}
+.hi-bar{width:140px;height:4px;border-radius:9999px;background:var(--ssp-n-900)}
+.frame-note{font-size:11px;line-height:16px;color:var(--ssp-n-400);max-width:390px}
+.frame[data-density="compact"] .listrow{height:56px}
+.frame .listrow,.frame .gamecard,.frame .prediction,.frame .copyable{width:358px}
+
+/* ---------- index 내비 ---------- */
+.navlist{max-width:642px;display:flex;flex-direction:column;gap:12px}
+.navcard{display:block;padding:20px 24px;border:1px solid var(--ssp-n-200);border-radius:12px;
+  background:var(--ssp-n-0);text-decoration:none}
+.navcard-t{font-size:17px;line-height:24px;font-weight:700;color:var(--ssp-n-900)}
+.navcard-d{font-size:13px;line-height:19px;color:var(--ssp-n-500);margin-top:4px}
