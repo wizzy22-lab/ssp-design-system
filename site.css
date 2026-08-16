@@ -258,8 +258,10 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .sb-right{display:flex;gap:6px;align-items:center}
 .sb-sig,.sb-wifi,.sb-bat{height:12px;border-radius:3px;background:var(--ssp-n-900)}
 .sb-sig{width:18px}.sb-wifi{width:16px}.sb-bat{width:24px}
-.frame-scroll{height:642px;padding:16px;overflow:hidden;background:var(--ssp-n-0);
-  display:flex;flex-direction:column;flex:0 0 auto}
+/* 높이는 고정값이 아니라 나머지를 채운다 — 844 - (48+56+64+34) = 642.
+   헤더가 탭 포함 100이거나 하단 CTA 78이 붙어도 자동으로 맞는다 */
+.frame-scroll{padding:16px;overflow:hidden;background:var(--ssp-n-0);
+  display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
 .frame-slot{flex:1;border:1.5px dashed var(--ssp-n-300);border-radius:12px;
   display:flex;align-items:center;justify-content:center;text-align:center;
   font-size:13px;line-height:19px;color:var(--ssp-n-400)}
@@ -276,3 +278,32 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   background:var(--ssp-n-0);text-decoration:none}
 .navcard-t{font-size:17px;line-height:24px;font-weight:700;color:var(--ssp-n-900)}
 .navcard-d{font-size:13px;line-height:19px;color:var(--ssp-n-500);margin-top:4px}
+
+/* ===== 06 프레임 조립 전용 — 컴포넌트가 아니라 화면 골격 ===== */
+.fsec{font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em;
+  color:var(--ssp-n-500);margin:20px 0 8px}
+.fsec:first-child{margin-top:0}
+.fdiv{height:1px;background:var(--ssp-n-200);margin:20px 0}
+.countrow{display:flex;gap:8px}
+.countchip{flex:1 1 0;height:64px;border-radius:12px;background:var(--ssp-n-50);
+  border:1px solid var(--ssp-n-200);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:4px}
+.cc-num{font-size:20px;line-height:24px;font-weight:750;letter-spacing:-.015em;
+  color:var(--ssp-n-900);font-variant-numeric:tabular-nums}
+.cc-lab{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-500)}
+.maplayer{position:relative;width:390px;background:var(--ssp-n-100);flex:1 1 auto;min-height:0;
+  overflow:hidden;display:flex;align-items:center;justify-content:center}
+.map-note{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-400)}
+.map-ov{position:absolute;left:16px;top:16px}
+.map-fab{position:absolute;right:16px;bottom:16px}
+.map-chips{position:absolute;left:16px;top:72px;display:flex;gap:8px}
+.map-pins{position:absolute;left:0;top:0;width:390px;height:390px}
+.map-pins>*{position:absolute}
+.ctabar{width:390px;height:78px;background:var(--ssp-n-0);
+  border-top:1px solid var(--ssp-n-200);
+  display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.kv{display:flex;justify-content:space-between;align-items:center;height:40px}
+.kv-k{font-size:13px;line-height:19px;color:var(--ssp-n-500)}
+.kv-v{font-size:15px;line-height:22px;font-weight:650;letter-spacing:-.01em;color:var(--ssp-n-900)}
+.ftitle{font-size:20px;line-height:28px;font-weight:700;letter-spacing:-.015em;color:var(--ssp-n-900)}
+.fmeta{font-size:13px;line-height:19px;color:var(--ssp-n-500);margin-top:4px}
