@@ -9,22 +9,22 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   background:var(--ssp-n-100);color:var(--ssp-n-900);-webkit-font-smoothing:antialiased;
   font-variant-numeric:tabular-nums;padding:48px}
 .page{max-width:1200px;margin:0 auto}
-.page-title{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+.page-title{font-size:var(--ssp-fs-24);font-weight:var(--ssp-fw-800);letter-spacing:-.02em;margin-bottom:8px}
 .page-sub{font-size:14px;color:var(--ssp-n-500);margin-bottom:40px}
 
 .group{background:var(--ssp-n-0);border:1px solid var(--ssp-n-200);border-radius:16px;
   padding:32px;margin-bottom:24px}
-.group-name{font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;
+.group-name{font-size:var(--ssp-fs-12);font-weight:var(--ssp-fw-750);letter-spacing:.1em;text-transform:uppercase;
   color:var(--ssp-n-500);margin-bottom:24px}
 .specs{display:flex;gap:32px;flex-wrap:wrap;align-items:flex-start}
 .spec{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.spec-label{font-size:11px;font-weight:700;color:var(--ssp-n-400);letter-spacing:.03em}
+.spec-label{font-size:var(--ssp-fs-11);font-weight:var(--ssp-fw-700);color:var(--ssp-n-400);letter-spacing:.03em}
 
 /* ---------- Button ---------- */
 .btn{height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;
-  justify-content:center;font-size:15px;line-height:20px;font-weight:650;letter-spacing:-.01em;
+  justify-content:center;font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-20);font-weight:var(--ssp-fw-650);letter-spacing:-.01em;
   white-space:nowrap;width:358px}
-.btn.inline{height:36px;width:auto;padding:0 14px;font-size:13px;font-weight:700}
+.btn.inline{height:36px;width:auto;padding:0 14px;font-size:var(--ssp-fs-13);font-weight:var(--ssp-fw-700)}
 .btn.compact{height:44px}
 .btn-primary{background:var(--ssp-ink-800);color:var(--ssp-n-0)}
 .btn-primary-press{background:var(--ssp-ink-900);color:var(--ssp-n-0)}
@@ -35,7 +35,7 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 
 /* ---------- StatusBadge ---------- */
 .badge{height:24px;padding:0 10px;border-radius:6px;display:inline-flex;align-items:center;
-  gap:6px;font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;white-space:nowrap}
+  gap:6px;font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);letter-spacing:.02em;white-space:nowrap}
 .badge-dot{width:6px;height:6px;border-radius:9999px}
 .badge-recruiting{background:var(--ssp-green-tint);color:var(--ssp-green-text)}
 .badge-recruiting .badge-dot{background:var(--ssp-green-solid)}
@@ -50,13 +50,13 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 
 /* ---------- FilterChip ---------- */
 .chip{height:36px;padding:0 14px;border-radius:9999px;display:inline-flex;align-items:center;
-  font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em}
+  font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-18);font-weight:var(--ssp-fw-700);letter-spacing:-.01em}
 .chip-rest{background:var(--ssp-n-0);color:var(--ssp-ink-700);border:1px solid var(--ssp-n-200)}
 .chip-selected{background:var(--ssp-ink-800);color:var(--ssp-n-0)}
 
 /* ---------- Input ---------- */
 .input{width:358px;height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--ssp-n-200);
-  background:var(--ssp-n-0);display:flex;align-items:center;font-size:15px;line-height:22px}
+  background:var(--ssp-n-0);display:flex;align-items:center;font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-22)}
 .input-placeholder{color:var(--ssp-n-400)}
 .input-filled{color:var(--ssp-n-900)}
 .input-focus{border-color:var(--ssp-ink-600);outline:2px solid var(--ssp-ink-600);outline-offset:2px}
@@ -65,10 +65,10 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 
 /* ---------- Avatar / Thumbnail ---------- */
 .avatar{border-radius:9999px;background:var(--ssp-ink-100);color:var(--ssp-ink-500);
-  display:flex;align-items:center;justify-content:center;font-weight:750;flex:0 0 auto}
-.avatar-sm{width:32px;height:32px;font-size:11px}
-.avatar-md{width:40px;height:40px;font-size:13px}
-.avatar-lg{width:56px;height:56px;font-size:17px}
+  display:flex;align-items:center;justify-content:center;font-weight:var(--ssp-fw-750);flex:0 0 auto}
+.avatar-sm{width:32px;height:32px;font-size:var(--ssp-fs-11)}
+.avatar-md{width:40px;height:40px;font-size:var(--ssp-fs-13)}
+.avatar-lg{width:56px;height:56px;font-size:var(--ssp-fs-17)}
 .thumb{width:44px;height:44px;border-radius:10px;background:var(--ssp-ink-100);
   display:flex;align-items:center;justify-content:center;font-size:18px;flex:0 0 auto}
 
@@ -77,9 +77,9 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   background:var(--ssp-n-0);padding:16px;display:flex;gap:12px;align-items:flex-start}
 .gamecard-closed{background:var(--ssp-n-50)}
 .gc-body{display:flex;flex-direction:column;gap:3px;flex:1}
-.gc-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em;color:var(--ssp-n-900)}
+.gc-title{font-size:var(--ssp-fs-17);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-700);letter-spacing:-.01em;color:var(--ssp-n-900)}
 .gamecard-closed .gc-title{color:var(--ssp-n-500)}
-.gc-meta{font-size:13px;line-height:19px;color:var(--ssp-n-500)}
+.gc-meta{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-500)}
 .gc-badge-row{margin-top:6px}
 
 /* ---------- ListRow ---------- */
@@ -87,8 +87,8 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   background:var(--ssp-n-0);border-bottom:1px solid var(--ssp-n-100)}
 .listrow-compact{height:56px}
 .lr-body{display:flex;flex-direction:column;gap:2px;flex:1}
-.lr-title{font-size:15px;line-height:20px;font-weight:650;letter-spacing:-.01em;color:var(--ssp-n-900)}
-.lr-sub{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-500)}
+.lr-title{font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-20);font-weight:var(--ssp-fw-650);letter-spacing:-.01em;color:var(--ssp-n-900)}
+.lr-sub{font-size:var(--ssp-fs-12);line-height:var(--ssp-lh-16);font-weight:var(--ssp-fw-500);color:var(--ssp-n-500)}
 .lr-chevron{width:24px;height:24px;display:flex;align-items:center;justify-content:center;
   color:var(--ssp-n-300);font-size:18px}
 
@@ -97,7 +97,7 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   background:var(--ssp-n-0);border-bottom:1px solid var(--ssp-n-100)}
 .ah-icon{width:24px;height:24px;display:flex;align-items:center;justify-content:center;
   font-size:18px;color:var(--ssp-n-900)}
-.ah-title{flex:1;text-align:center;font-size:17px;line-height:24px;font-weight:700;
+.ah-title{flex:1;text-align:center;font-size:var(--ssp-fs-17);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-700);
   letter-spacing:-.01em}
 
 /* ---------- BottomNav ---------- */
@@ -105,8 +105,8 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   border-top:1px solid var(--ssp-n-200)}
 .bn-tab{width:78px;height:64px;display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:3px}
-.bn-icon{font-size:20px;line-height:24px;color:var(--ssp-n-400);opacity:.55}
-.bn-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-400)}
+.bn-icon{font-size:var(--ssp-fs-20);line-height:var(--ssp-lh-24);color:var(--ssp-n-400);opacity:.55}
+.bn-label{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);letter-spacing:.02em;color:var(--ssp-n-400)}
 .bn-tab-active .bn-icon{color:var(--ssp-ink-800);opacity:1}
 .bn-tab-active .bn-label{color:var(--ssp-ink-800)}
 
@@ -119,12 +119,12 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 /* ---------- SearchBar ---------- */
 .searchbar{width:358px;height:48px;padding:0 14px;border-radius:12px;background:var(--ssp-n-0);
   box-shadow:var(--ssp-shadow-2);display:flex;align-items:center;gap:10px;
-  font-size:15px;line-height:22px}
+  font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-22)}
 
 /* ---------- FAB ---------- */
 .fab{width:48px;height:48px;border-radius:9999px;background:var(--ssp-ink-800);
   color:var(--ssp-n-0);display:flex;align-items:center;justify-content:center;
-  font-size:20px;box-shadow:var(--ssp-shadow-2)}
+  font-size:var(--ssp-fs-20);box-shadow:var(--ssp-shadow-2)}
 
 /* ---------- MapPin — SVG 물방울 ----------
    네이버 POI는 전부 원형 22~28px이다. 우리 핀은 아래로 뾰족한 물방울이라
@@ -135,31 +135,31 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .pin>svg{position:absolute;top:0;left:0;width:36px;height:44px}
 .pin span{position:absolute;top:0;left:0;width:36px;height:34px;
   display:flex;align-items:center;justify-content:center;
-  font-size:13px;line-height:16px;font-weight:800;color:var(--ssp-n-0)}
+  font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-16);font-weight:var(--ssp-fw-800);color:var(--ssp-n-0)}
 .pin-selected{width:44px;height:54px}
 .pin-selected>svg{width:44px;height:54px}
-.pin-selected span{width:44px;height:42px;font-size:15px;line-height:18px}
+.pin-selected span{width:44px;height:42px;font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-18)}
 .cluster{width:44px;height:44px;border-radius:9999px;background:var(--ssp-ink-800);
   border:2px solid var(--ssp-n-0);box-shadow:var(--ssp-shadow-2);
   display:flex;align-items:center;justify-content:center;
-  font-size:14px;line-height:18px;font-weight:800;color:var(--ssp-n-0);flex:0 0 auto}
+  font-size:14px;line-height:var(--ssp-lh-18);font-weight:var(--ssp-fw-800);color:var(--ssp-n-0);flex:0 0 auto}
 
 /* ---------- PredictionCard ---------- */
 .prediction{width:358px;border-radius:16px;padding:18px;background:var(--ssp-n-50);
   border:2px dashed var(--ssp-n-300);display:flex;flex-direction:column;gap:8px;position:relative}
-.pc-conf{display:flex;align-items:center;gap:6px;font-size:11px;line-height:14px;
-  font-weight:750;letter-spacing:.02em}
+.pc-conf{display:flex;align-items:center;gap:6px;font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);
+  font-weight:var(--ssp-fw-750);letter-spacing:.02em}
 .pc-dots{display:flex;gap:3px}
 .pc-dot{width:6px;height:6px;border-radius:9999px;background:var(--ssp-n-300)}
-.pc-value{font-size:28px;line-height:32px;font-weight:800;letter-spacing:-.02em;color:var(--ssp-n-900)}
-.pc-meta{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-500)}
+.pc-value{font-size:var(--ssp-fs-28);line-height:var(--ssp-lh-32);font-weight:var(--ssp-fw-800);letter-spacing:-.02em;color:var(--ssp-n-900)}
+.pc-meta{font-size:var(--ssp-fs-12);line-height:var(--ssp-lh-16);font-weight:var(--ssp-fw-500);color:var(--ssp-n-500)}
 .pc-stepper{display:flex;gap:8px;margin-top:6px}
 .pc-step{width:36px;height:36px;border-radius:8px;border:1px solid var(--ssp-n-200);
   background:var(--ssp-n-0);display:flex;align-items:center;justify-content:center;
-  font-size:17px;font-weight:700;color:var(--ssp-n-700)}
+  font-size:var(--ssp-fs-17);font-weight:var(--ssp-fw-700);color:var(--ssp-n-700)}
 .pc-edit{position:absolute;top:18px;right:18px;height:32px;padding:0 12px;border-radius:8px;
   border:1px solid var(--ssp-n-200);background:var(--ssp-n-0);display:flex;align-items:center;
-  font-size:11px;line-height:14px;font-weight:750;color:var(--ssp-ink-700)}
+  font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);color:var(--ssp-ink-700)}
 .pc-high .pc-conf{color:var(--ssp-ink-600)}
 .pc-high .pc-dot{background:var(--ssp-ink-600)}
 .pc-medium .pc-conf{color:var(--ssp-ink-500)}
@@ -173,17 +173,17 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .cb-header{height:44px;padding:0 16px;background:var(--ssp-n-50);
   border-bottom:1px solid var(--ssp-n-100);display:flex;align-items:center;
   justify-content:space-between}
-.cb-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-500)}
+.cb-label{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);letter-spacing:.02em;color:var(--ssp-n-500)}
 .cb-body{padding:16px;font-family:'SF Mono','Roboto Mono',ui-monospace,monospace;
-  font-size:13px;line-height:24px;color:var(--ssp-n-800);white-space:pre-line}
+  font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-24);color:var(--ssp-n-800);white-space:pre-line}
 
 /* ---------- EmptyState ---------- */
 .empty{width:358px;border-radius:16px;border:1px solid var(--ssp-n-200);background:var(--ssp-n-0);
   padding:32px 20px;display:flex;flex-direction:column;align-items:center;gap:8px}
 .empty-icon{width:72px;height:72px;border-radius:9999px;background:var(--ssp-n-100);
   display:flex;align-items:center;justify-content:center;font-size:32px;margin-bottom:10px}
-.empty-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em}
-.empty-desc{font-size:13px;line-height:19px;color:var(--ssp-n-500);text-align:center;
+.empty-title{font-size:var(--ssp-fs-17);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-700);letter-spacing:-.01em}
+.empty-desc{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-500);text-align:center;
   margin-bottom:12px}
 
 /* ---------- Skeleton ---------- */
@@ -197,14 +197,14 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .swatch-row{display:flex;flex-wrap:wrap;gap:12px}
 .swatch{width:120px}
 .swatch-chip{width:120px;height:72px;border-radius:8px;border:1px solid var(--ssp-n-200)}
-.swatch-name{font-size:12px;line-height:16px;font-weight:700;margin-top:8px;color:var(--ssp-n-900)}
-.swatch-hex{font-size:11px;line-height:14px;font-weight:500;color:var(--ssp-n-500)}
+.swatch-name{font-size:var(--ssp-fs-12);line-height:var(--ssp-lh-16);font-weight:var(--ssp-fw-700);margin-top:8px;color:var(--ssp-n-900)}
+.swatch-hex{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-500);color:var(--ssp-n-500)}
 .type-row{display:flex;flex-direction:column;gap:6px;padding:14px 0;
   border-bottom:1px solid var(--ssp-n-100)}
-.type-name{font-size:11px;line-height:14px;font-weight:750;color:var(--ssp-n-400);letter-spacing:.03em}
+.type-name{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);color:var(--ssp-n-400);letter-spacing:.03em}
 .shadow-row{display:flex;gap:20px;flex-wrap:wrap}
 .shadow-box{width:140px;height:88px;border-radius:12px;background:var(--ssp-n-0);
-  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:var(--ssp-fs-12);font-weight:var(--ssp-fw-700);
   color:var(--ssp-n-500)}
 
 /* ---------- 아이콘 · Material Symbols ---------- */
@@ -228,24 +228,24 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .segment{width:390px;height:44px;display:flex;background:var(--ssp-n-0);
   border-bottom:1px solid var(--ssp-n-200)}
 .seg-tab{flex:1;display:flex;align-items:center;justify-content:center;
-  font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em;color:var(--ssp-n-500)}
+  font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-18);font-weight:var(--ssp-fw-700);letter-spacing:-.01em;color:var(--ssp-n-500)}
 .seg-tab-on{color:var(--ssp-ink-800);border-bottom:2px solid var(--ssp-ink-800)}
 
 /* ---------- BottomSheet 내부 ---------- */
-.sheet-title{font-size:17px;line-height:24px;font-weight:700;letter-spacing:-.01em;
+.sheet-title{font-size:var(--ssp-fs-17);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-700);letter-spacing:-.01em;
   color:var(--ssp-n-900);margin-bottom:16px}
-.sheet-label{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;
+.sheet-label{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);letter-spacing:.02em;
   color:var(--ssp-n-500);margin:16px 0 8px}
 .chiprow{display:flex;gap:8px;flex-wrap:wrap}
 .picker{display:flex;gap:8px;background:var(--ssp-n-50);border-radius:12px;padding:8px}
 .picker-col{flex:1;display:flex;flex-direction:column;gap:4px}
 .picker-item{height:36px;display:flex;align-items:center;justify-content:center;
-  font-size:15px;line-height:22px;color:var(--ssp-n-400);border-radius:8px}
-.picker-item-on{background:var(--ssp-n-0);color:var(--ssp-n-900);font-weight:700}
+  font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-22);color:var(--ssp-n-400);border-radius:8px}
+.picker-item-on{background:var(--ssp-n-0);color:var(--ssp-n-900);font-weight:var(--ssp-fw-700)}
 
 /* ---------- SearchBar 내부 ---------- */
 .sb-icon{width:20px;height:20px;flex:0 0 auto;color:var(--ssp-n-500)}
-.sb-text{flex:1;font-size:15px;line-height:22px;color:var(--ssp-n-900)}
+.sb-text{flex:1;font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-22);color:var(--ssp-n-900)}
 .sb-ph{color:var(--ssp-n-400)}
 
 /* ---------- 화면 프레임 ---------- */
@@ -254,7 +254,7 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .sb{height:48px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;
   background:var(--ssp-n-0);flex:0 0 auto}
-.sb-time{font-size:15px;line-height:20px;font-weight:650;color:var(--ssp-n-900)}
+.sb-time{font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-20);font-weight:var(--ssp-fw-650);color:var(--ssp-n-900)}
 .sb-right{display:flex;gap:6px;align-items:center}
 .sb-sig,.sb-wifi,.sb-bat{height:12px;border-radius:3px;background:var(--ssp-n-900)}
 .sb-sig{width:18px}.sb-wifi{width:16px}.sb-bat{width:24px}
@@ -264,11 +264,11 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
 .frame-slot{flex:1;border:1.5px dashed var(--ssp-n-300);border-radius:12px;
   display:flex;align-items:center;justify-content:center;text-align:center;
-  font-size:13px;line-height:19px;color:var(--ssp-n-400)}
+  font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-400)}
 .hi{height:34px;display:flex;align-items:center;justify-content:center;
   background:var(--ssp-n-0);flex:0 0 auto}
 .hi-bar{width:140px;height:4px;border-radius:9999px;background:var(--ssp-n-900)}
-.frame-note{font-size:11px;line-height:16px;color:var(--ssp-n-400);max-width:390px}
+.frame-note{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-16);color:var(--ssp-n-400);max-width:390px}
 .frame[data-density="compact"] .listrow{height:56px}
 .frame .listrow,.frame .gamecard,.frame .prediction,.frame .copyable{width:358px}
 
@@ -276,11 +276,11 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .navlist{max-width:642px;display:flex;flex-direction:column;gap:12px}
 .navcard{display:block;padding:20px 24px;border:1px solid var(--ssp-n-200);border-radius:12px;
   background:var(--ssp-n-0);text-decoration:none}
-.navcard-t{font-size:17px;line-height:24px;font-weight:700;color:var(--ssp-n-900)}
-.navcard-d{font-size:13px;line-height:19px;color:var(--ssp-n-500);margin-top:4px}
+.navcard-t{font-size:var(--ssp-fs-17);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-700);color:var(--ssp-n-900)}
+.navcard-d{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-500);margin-top:4px}
 
 /* ===== 06 프레임 조립 전용 — 컴포넌트가 아니라 화면 골격 ===== */
-.fsec{font-size:13px;line-height:18px;font-weight:700;letter-spacing:-.01em;
+.fsec{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-18);font-weight:var(--ssp-fw-700);letter-spacing:-.01em;
   color:var(--ssp-n-500);margin:20px 0 8px}
 .fsec:first-child{margin-top:0}
 .fdiv{height:1px;background:var(--ssp-n-200);margin:20px 0}
@@ -288,12 +288,12 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
 .countchip{flex:1 1 0;height:64px;border-radius:12px;background:var(--ssp-n-50);
   border:1px solid var(--ssp-n-200);display:flex;flex-direction:column;
   align-items:center;justify-content:center;gap:4px}
-.cc-num{font-size:20px;line-height:24px;font-weight:750;letter-spacing:-.015em;
+.cc-num{font-size:var(--ssp-fs-20);line-height:var(--ssp-lh-24);font-weight:var(--ssp-fw-750);letter-spacing:-.015em;
   color:var(--ssp-n-900);font-variant-numeric:tabular-nums}
-.cc-lab{font-size:11px;line-height:14px;font-weight:750;letter-spacing:.02em;color:var(--ssp-n-500)}
+.cc-lab{font-size:var(--ssp-fs-11);line-height:var(--ssp-lh-14);font-weight:var(--ssp-fw-750);letter-spacing:.02em;color:var(--ssp-n-500)}
 .maplayer{position:relative;width:390px;background:var(--ssp-n-100);flex:1 1 auto;min-height:0;
   overflow:hidden;display:flex;align-items:center;justify-content:center}
-.map-note{font-size:12px;line-height:16px;font-weight:500;color:var(--ssp-n-400)}
+.map-note{font-size:var(--ssp-fs-12);line-height:var(--ssp-lh-16);font-weight:var(--ssp-fw-500);color:var(--ssp-n-400)}
 .map-ov{position:absolute;left:16px;top:16px}
 .map-fab{position:absolute;right:16px;bottom:16px}
 .map-chips{position:absolute;left:16px;top:72px;display:flex;gap:8px}
@@ -303,7 +303,7 @@ body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,sans-s
   border-top:1px solid var(--ssp-n-200);
   display:flex;align-items:center;justify-content:center;flex:0 0 auto}
 .kv{display:flex;justify-content:space-between;align-items:center;height:40px}
-.kv-k{font-size:13px;line-height:19px;color:var(--ssp-n-500)}
-.kv-v{font-size:15px;line-height:22px;font-weight:650;letter-spacing:-.01em;color:var(--ssp-n-900)}
-.ftitle{font-size:20px;line-height:28px;font-weight:700;letter-spacing:-.015em;color:var(--ssp-n-900)}
-.fmeta{font-size:13px;line-height:19px;color:var(--ssp-n-500);margin-top:4px}
+.kv-k{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-500)}
+.kv-v{font-size:var(--ssp-fs-15);line-height:var(--ssp-lh-22);font-weight:var(--ssp-fw-650);letter-spacing:-.01em;color:var(--ssp-n-900)}
+.ftitle{font-size:var(--ssp-fs-20);line-height:var(--ssp-lh-28);font-weight:var(--ssp-fw-700);letter-spacing:-.015em;color:var(--ssp-n-900)}
+.fmeta{font-size:var(--ssp-fs-13);line-height:var(--ssp-lh-19);color:var(--ssp-n-500);margin-top:4px}

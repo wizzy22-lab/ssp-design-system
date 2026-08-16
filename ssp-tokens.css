@@ -186,7 +186,7 @@
   --ssp-map-chip-shadow:  var(--ssp-shadow-2);
   --ssp-map-card-shadow:  var(--ssp-shadow-3);
   --ssp-map-sheet-shadow: var(--ssp-shadow-4);
-  --ssp-map-pin-size: 28px;
+  --ssp-map-pin-size: 36px;
   --ssp-map-pin-size-active: 36px;
   --ssp-map-my-location: var(--ssp-ink-800);
 
@@ -205,6 +205,34 @@
   --ssp-list-row-h:     72px;
   --ssp-section-gap:    28px;
   --ssp-screen-pad-x:   16px;
+  /* ---- 타입 스케일 — 임포트에서 폰트 크기가 스페이싱 변수를 훔쳐 쓰지 않도록 별도 노출 ---- */
+  --ssp-fs-11: 11px;
+  --ssp-fs-12: 12px;
+  --ssp-fs-13: 13px;
+  --ssp-fs-15: 15px;
+  --ssp-fs-16: 16px;
+  --ssp-fs-17: 17px;
+  --ssp-fs-20: 20px;
+  --ssp-fs-24: 24px;
+  --ssp-fs-28: 28px;
+  --ssp-fs-34: 34px;
+  --ssp-lh-14: 14px;
+  --ssp-lh-16: 16px;
+  --ssp-lh-18: 18px;
+  --ssp-lh-19: 19px;
+  --ssp-lh-20: 20px;
+  --ssp-lh-22: 22px;
+  --ssp-lh-24: 24px;
+  --ssp-lh-28: 28px;
+  --ssp-lh-32: 32px;
+  --ssp-lh-40: 40px;
+  --ssp-fw-400: 400;
+  --ssp-fw-500: 500;
+  --ssp-fw-650: 650;
+  --ssp-fw-700: 700;
+  --ssp-fw-750: 750;
+  --ssp-fw-800: 800;
+
 }
 
 /* compact = 팀 리드 콘솔. 정보 밀도가 곧 친절함인 화면. */
