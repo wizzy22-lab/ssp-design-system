@@ -57,15 +57,15 @@
   --ssp-track-none: 0;         --ssp-track-wide: 0.02em;    --ssp-track-wider: 0.05em;
 
   /* ---------- PRIMITIVE · SPACE (base 4) ---------- */
-  --ssp-space-0: 0px;    --ssp-space-1: 2px;   --ssp-space-2: 4px;   --ssp-space-3: 6px;
-  --ssp-space-4: 8px;    --ssp-space-5: 10px;  --ssp-space-6: 12px;  --ssp-space-7: 16px;
-  --ssp-space-8: 20px;   --ssp-space-9: 24px;  --ssp-space-10: 32px; --ssp-space-11: 40px;
-  --ssp-space-12: 48px;  --ssp-space-13: 64px;
+  --ssp-space-0: 0px;    --ssp-space-2: 2px;   --ssp-space-4: 4px;   --ssp-space-6: 6px;
+  --ssp-space-8: 8px;    --ssp-space-10: 10px;  --ssp-space-12: 12px;  --ssp-space-16: 16px;
+  --ssp-space-20: 20px;   --ssp-space-24: 24px;  --ssp-space-32: 32px; --ssp-space-40: 40px;
+  --ssp-space-48: 48px;  --ssp-space-64: 64px;
 
   /* ---------- PRIMITIVE · RADIUS ---------- */
-  --ssp-radius-none: 0px;  --ssp-radius-xs: 4px;   --ssp-radius-sm: 6px;
-  --ssp-radius-md: 8px;    --ssp-radius-lg: 10px;  --ssp-radius-xl: 12px;
-  --ssp-radius-2xl: 16px;  --ssp-radius-3xl: 20px; --ssp-radius-full: 9999px;
+  --ssp-radius-0: 0px;  --ssp-radius-4: 4px;   --ssp-radius-6: 6px;
+  --ssp-radius-8: 8px;    --ssp-radius-10: 10px;  --ssp-radius-12: 12px;
+  --ssp-radius-16: 16px;  --ssp-radius-20: 20px; --ssp-radius-9999: 9999px;
 
   /* ---------- PRIMITIVE · SHADOW ---------- */
   --ssp-shadow-1: 0 1px 2px rgba(11,17,24,.08);
@@ -81,7 +81,6 @@
   --ssp-ease-enter:    cubic-bezier(.05,.7,.1,1);
   --ssp-ease-exit:     cubic-bezier(.3,0,.8,.15);
   --ssp-ease-spring:   cubic-bezier(.34,1.4,.64,1);
-
 
   /* ============================================================
      SEMANTIC
@@ -113,10 +112,7 @@
   --ssp-border-suggestion:  var(--ssp-n-300);       /* dashed 1.5px */
   --ssp-border-focus-light: var(--ssp-ink-600);     /* 10.57 · 밝은 배경 */
   --ssp-border-focus-dark:  var(--ssp-n-0);         /* 16.82 · 잉크 배경 */
-  --ssp-border-focus-width: 2px;
-  --ssp-border-focus-offset:2px;
   --ssp-border-map-pin:     var(--ssp-n-0);
-  --ssp-border-map-pin-width: 2px;
 
   /* ---------- ACTION (위계는 명도와 채움 방식으로만) ---------- */
   --ssp-action-primary-bg:            var(--ssp-ink-800);  /* 16.82 with white */
@@ -186,25 +182,12 @@
   --ssp-map-chip-shadow:  var(--ssp-shadow-2);
   --ssp-map-card-shadow:  var(--ssp-shadow-3);
   --ssp-map-sheet-shadow: var(--ssp-shadow-4);
-  --ssp-map-pin-size: 36px;
-  --ssp-map-pin-size-active: 36px;
   --ssp-map-my-location: var(--ssp-ink-800);
 
   /* ---------- COMPONENT RADIUS ----------
      무액센트의 경직성을 상쇄하는 첫 번째 레버. 한 단계씩 크게. */
-  --ssp-r-button: 12px;   --ssp-r-input: 12px;   --ssp-r-chip: 9999px;
-  --ssp-r-card: 16px;     --ssp-r-sheet: 20px;   --ssp-r-badge: 6px;
-  --ssp-r-thumbnail: 10px;--ssp-r-modal: 20px;   --ssp-r-toast: 12px;
 
   /* ---------- DENSITY · default = comfortable (플레이어) ---------- */
-  --ssp-control-height: 48px;
-  --ssp-touch-target:   48px;
-  --ssp-card-pad-x:     16px;
-  --ssp-card-pad-y:     16px;
-  --ssp-card-gap:       12px;
-  --ssp-list-row-h:     72px;
-  --ssp-section-gap:    28px;
-  --ssp-screen-pad-x:   16px;
   /* ---- 타입 스케일 — 임포트에서 폰트 크기가 스페이싱 변수를 훔쳐 쓰지 않도록 별도 노출 ---- */
   --ssp-fs-11: 11px;
   --ssp-fs-12: 12px;
@@ -233,21 +216,20 @@
   --ssp-fw-750: 750;
   --ssp-fw-800: 800;
 
+  /* ---- 값이 겹치는 시맨틱 숫자 변수는 :root에서 뺐다 ----------------------
+     이유: html.to.design은 '값이 같은 변수'를 찾아 속성에 묶는다.
+     radius 12 하나에 후보가 7개(space-12 / radius-12 / r-button / r-input /
+     r-toast / card-gap / card-pad-y)면 어느 것이 묶일지 통제할 수 없고,
+     실제로 폰트 크기 12가 card-gap에, 행간 16이 screen-pad-x에 묶였다.
+     card-gap을 16으로 바꾸면 글자 크기가 따라 커진다.
+
+     규칙: 임포트되는 :root에는 값 하나당 변수 하나만 둔다.
+     컴포넌트 규격(버튼 radius 12, 카드 패딩 16, 컨트롤 높이 48/44 등)은
+     ssp-tokens.json과 컴포넌트 스펙 문서가 보관한다. CSS는 스케일만 노출한다. */
+
 }
 
 /* compact = 팀 리드 콘솔. 정보 밀도가 곧 친절함인 화면. */
-[data-density="compact"] {
-  --ssp-control-height: 44px;
-  --ssp-touch-target:   44px;
-  --ssp-card-pad-x:     14px;
-  --ssp-card-pad-y:     12px;
-  --ssp-card-gap:       8px;
-  --ssp-list-row-h:     56px;
-  --ssp-section-gap:    20px;
-  --ssp-screen-pad-x:   16px;
-}
-
-
 /* ============================================================
    TYPOGRAPHY CLASSES
    ============================================================ */
@@ -266,7 +248,6 @@
                 font-variant-numeric:tabular-nums; font-feature-settings:'tnum'; }
 .ssp-number2  { font-size:20px; line-height:24px; font-weight:750; letter-spacing:-.015em;
                 font-variant-numeric:tabular-nums; font-feature-settings:'tnum'; }
-
 
 /* ============================================================
    ACCESSIBILITY
